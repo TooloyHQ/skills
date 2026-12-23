@@ -1,11 +1,10 @@
 ---
 name: ai-usage-resets
 description: Check when AI coding tools (Codex, Claude, Grok, Antigravity, MiniMax Code) last had their usage limits reset by the vendor for everyone, whether a reset is announced, and the history of past resets with source posts. Use when the user asks "did Codex reset?", "has Claude reset limits today?", why their quota suddenly refilled, or how often resets happen. Covers public vendor announcements, not the user's own remaining quota or personal reset time.
-license: MIT
 compatibility: Needs network access, through either the Tooloy MCP server or an HTTP client such as curl.
 metadata:
   author: Tooloy
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # AI usage-limit resets

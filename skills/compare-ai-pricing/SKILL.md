@@ -1,11 +1,10 @@
 ---
 name: compare-ai-pricing
 description: Look up and compare current prices of AI subscriptions (Claude, ChatGPT, Gemini, Grok, Kimi, GLM and others) and pay-as-you-go model APIs, and estimate the monthly cost of a token volume. Use when the user asks what an AI plan or model API costs, which plans include a model or fit a budget, which API is cheapest, or whether an API or a subscription is cheaper for their usage. Not for deciding what to charge for the user's own product.
-license: MIT
 compatibility: Needs network access, through either the Tooloy MCP server or an HTTP client such as curl.
 metadata:
   author: Tooloy
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Compare AI pricing
