@@ -5,12 +5,12 @@ license: MIT
 compatibility: Needs network access, through either the Tooloy MCP server or an HTTP client such as curl.
 metadata:
   author: Tooloy
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # AI usage-limit resets
 
-Vendors sometimes refill usage limits for many users at once, outside the normal schedule. Tooloy records these announcements with links to the original posts. The service is free and read-only, and needs no account or API key.
+Vendors sometimes refill usage limits for many users at once, outside the normal schedule. [Tooloy](https://tooloy.com) records these announcements with links to the original posts. The service is free and read-only, and needs no account or API key.
 
 ## Check what the user means
 

@@ -5,12 +5,12 @@ license: MIT
 compatibility: Needs network access, through either the Tooloy MCP server or an HTTP client such as curl.
 metadata:
   author: Tooloy
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Compare AI pricing
 
-AI prices and model line-ups change often, so do not answer from memory. Get them from Tooloy's free, read-only service. It needs no account or API key.
+AI prices and model line-ups change often, so do not answer from memory. Get them from [Tooloy](https://tooloy.com)'s free, read-only service. It needs no account or API key.
 
 ## Call the service
 
