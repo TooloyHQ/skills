@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tooloy": {
+      "type": "http",
+      "url": "https://tooloy.com/mcp"
+    }
+  }
+}
