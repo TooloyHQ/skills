@@ -1,35 +1,26 @@
 ---
 name: ai-usage-resets
 description: Check when AI coding tools (Codex, Claude, Grok, Antigravity, MiniMax Code) last had their usage limits reset by the vendor for everyone, whether a reset is announced, and the history of past resets with source posts. Use when the user asks "did Codex reset?", "has Claude reset limits today?", why their quota suddenly refilled, or how often resets happen. Covers public vendor announcements, not the user's own remaining quota or personal reset time.
-compatibility: Needs network access, through either the Tooloy MCP server or an HTTP client such as curl.
+compatibility: Needs network access and the Tooloy MCP server, which this plugin includes.
 metadata:
   author: Tooloy
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # AI usage-limit resets
 
-Vendors sometimes refill usage limits for many users at once, outside the normal schedule. [Tooloy](https://tooloy.com) records these announcements with links to the original posts. The service is free and read-only, and needs no account or API key.
+Vendors sometimes refill usage limits for many users at once, outside the normal schedule. Tooloy records these announcements with links to the original posts. The service is free and read-only, and needs no account.
 
 ## Check what the user means
 
 - **A reset the vendor gave to everyone**: use this skill.
-- **Their own remaining quota or next reset time**: this skill cannot see it. Point them to the usage view of their tool, such as `/usage` in Claude Code or `/status` in Codex. Do not read their credentials or session files to find it.
+- **Their own remaining quota or next reset time**: this skill cannot see it. Point them to the usage view of their tool. Do not look through their local files to find it.
 
 If it is unclear, answer the public part and say that their personal window is separate.
 
 ## Call the service
 
-If the tools `get_reset_status` and `list_reset_events` are available from a Tooloy MCP server, use them. Otherwise send the same call over HTTP:
-
-```bash
-curl -sS https://tooloy.com/mcp \
-  -H 'Content-Type: application/json' \
-  -H 'Accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_reset_status","arguments":{"product":"codex"}}}'
-```
-
-The reply is one `data:` line. The result is JSON text in `result.content[0].text`. If `error` or `result.isError` is present, read its message, correct the arguments and retry once.
+Use the tools `get_reset_status` and `list_reset_events` from the Tooloy MCP server. If a call returns an error, read its message, correct the arguments and retry once.
 
 **`get_reset_status`**: the latest reset, any announced one, and how often resets happen. `product` is `codex`, `claude`, `grok`, `antigravity` or `minimax`; leave it out for all of them.
 
@@ -59,8 +50,6 @@ The reply is one `data:` line. The result is JSON text in `result.content[0].tex
 1. Start with yes, no or the date, and how long ago it was.
 2. Say who it applied to, if known.
 3. Link the source post in `sources`.
-4. Link the tracker in `page_url` once, such as the [Codex reset tracker](https://tooloy.com/tools/codex-reset).
+4. Link the tracker in `page_url` once.
 
-If the service cannot be reached, say so. Do not guess a reset date.
-
-To connect the MCP server instead of using HTTP, see the [setup guide](https://tooloy.com/docs/mcp).
+If the tools are missing or the service cannot be reached, say so. Do not guess a reset date.
