@@ -1,0 +1,19 @@
+{
+  "name": "tooloy",
+  "displayName": "Tooloy",
+  "version": "0.1.1",
+  "description": "Compare AI subscription and API prices, estimate costs, and track usage-limit resets. Free, read-only MCP server and two skills; no account needed.",
+  "author": {
+    "name": "Tooloy",
+    "url": "https://tooloy.com"
+  },
+  "homepage": "https://tooloy.com",
+  "repository": "https://github.com/TooloyHQ/skills",
+  "license": "MIT",
+  "keywords": ["mcp", "ai-pricing", "llm-pricing", "api-cost", "usage-limits", "codex", "claude"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://tooloy.com/docs/mcp",
+  "supportUrl": "https://tooloy.com/docs/mcp",
+  "privacyPolicyUrl": "https://tooloy.com/privacy-policy",
+  "termsOfServiceUrl": "https://tooloy.com/terms-of-service"
+}
