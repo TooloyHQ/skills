@@ -1,7 +1,7 @@
 {
   "name": "tooloy",
   "displayName": "Tooloy",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Compare AI subscription and API prices, estimate costs, and track usage-limit resets. Free, read-only MCP server and two skills; no account needed.",
   "author": {
     "name": "Tooloy",
