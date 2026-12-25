@@ -11,7 +11,7 @@
   "repository": "https://github.com/TooloyHQ/skills",
   "license": "MIT",
   "keywords": ["mcp", "ai-pricing", "llm-pricing", "api-cost", "usage-limits", "codex", "claude"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://tooloy.com/docs/mcp",
   "supportUrl": "https://tooloy.com/docs/mcp",
   "privacyPolicyUrl": "https://tooloy.com/privacy-policy",
